@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade – Resumo para ticket (Beemore)</title>
+<style>
+  body { font: 16px/1.6 "Segoe UI", system-ui, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 16px; color: #1f1d2b; background: #fff; }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  h2 { font-size: 19px; margin-top: 28px; }
+  .data { color: #6b6880; margin-top: 0; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<h1>Política de privacidade</h1>
+<p class="data">Extensão "Resumo para ticket - Beemore" para o Microsoft Edge · atualizada em 9 de dezembro de 2026</p>
+
+<p>Esta extensão é uma ferramenta interna da equipe de suporte técnico. Ela funciona só nas páginas do Beemore
+(<code>app.beemore.com</code>), um sistema de atendimento em que a pessoa já está logada com a conta da empresa.</p>
+
+<h2>O que a extensão lê</h2>
+<ul>
+  <li>O texto, as imagens e os arquivos do atendimento (chat) aberto, ou o título, a descrição e as notas do ticket aberto.</li>
+  <li>Isso só acontece quando a pessoa clica em <b>Iniciar resumo</b> ou <b>Refazer</b> no painel da extensão. Abrir o painel não lê nada.</li>
+  <li>Para ler, a extensão usa o mesmo acesso que a própria tela do Beemore está usando. Esse acesso fica só na memória da página: não é gravado nem enviado a lugar nenhum.</li>
+</ul>
+
+<h2>Para onde o texto vai</h2>
+<ul>
+  <li>O texto lido é entregue a um programa instalado no próprio computador (o "conector"), que o passa ao <b>Claude Code</b>, da Anthropic, instalado e logado no mesmo computador com a conta Claude da empresa. O Claude escreve o resumo e ele volta para o painel.</li>
+  <li>Antes do primeiro resumo, a extensão pede o aceite da pessoa para esse envio.</li>
+  <li>O uso do Claude segue os termos da conta da empresa com a Anthropic. O conector pede que a conversa não seja salva como sessão do Claude Code.</li>
+  <li>A extensão não envia o texto, nem qualquer outro dado, para nenhum outro serviço, site ou pessoa.</li>
+</ul>
+
+<h2>O que fica guardado</h2>
+<ul>
+  <li>O resumo de cada chat ou ticket fica na memória da sessão do Edge, para não se perder ao trocar de aba, e some ao fechar o navegador (ou ao clicar em Descartar).</li>
+  <li>O aceite do primeiro uso fica guardado no Edge deste computador.</li>
+  <li>O conector grava no computador só um registro técnico com horários e erros, nunca o conteúdo das conversas. O arquivo de diagnóstico só é criado quando a pessoa clica em "Diagnóstico" e fica no próprio computador.</li>
+</ul>
+
+<h2>O que a extensão não faz</h2>
+<ul>
+  <li>Não coleta histórico de navegação, localização, dados de login ou dados financeiros.</li>
+  <li>Não vende nem compartilha dados com terceiros.</li>
+  <li>Não salva nada no Beemore sozinha: ela preenche o formulário do ticket e quem confere e clica em Salvar é a pessoa.</li>
+  <li>Não baixa nem executa código de fora do pacote da extensão.</li>
+</ul>
+
+<h2>Contato</h2>
+<p>Dúvidas sobre esta política: abra uma pergunta em
+<a href="https://github.com/carlosdiasitl/resumo-beemore-privacidade/issues">github.com/carlosdiasitl/resumo-beemore-privacidade/issues</a>.</p>
+</body>
+</html>
